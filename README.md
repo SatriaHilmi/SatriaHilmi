@@ -65,13 +65,13 @@ I'm Strasln
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 130 hrs 4 mins
+Total Time: 131 hrs 6 mins
 
-TypeScript       62 hrs 29 mins        ░░░░░░░░░░░░█████████████   48.05 %
-Astro            37 hrs 33 mins        ░░░░░░░██████████████████   28.88 %
-PHP              6 hrs 38 mins         ░████████████████████████   05.10 %
-MDX              6 hrs 13 mins         ░████████████████████████   04.78 %
-HTML             4 hrs 14 mins         ░████████████████████████   03.26 %
+TypeScript       63 hrs 31 mins        ░░░░░░░░░░░░█████████████   48.45 %
+Astro            37 hrs 33 mins        ░░░░░░░██████████████████   28.65 %
+PHP              6 hrs 38 mins         ░████████████████████████   05.06 %
+MDX              6 hrs 13 mins         ░████████████████████████   04.75 %
+HTML             4 hrs 14 mins         ░████████████████████████   03.23 %
 ```
 
 <!--END_SECTION:waka-->
